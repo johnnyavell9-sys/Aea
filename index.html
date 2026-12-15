@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa horario de sesiones</title>
+  <meta name="description" content="Cronología por activo de las sesiones de Asia, Londres y Nueva York en hora de Perú, con las horas y minutos críticos.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/charts.css">
+</head>
+<body>
+  <a class="skip" href="#app">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="header-row">
+      <a class="brand" href="#/">
+        <b>Mapa horario de sesiones</b>
+        <span>Lunes 14 de diciembre de 2026</span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#/" data-route="overview">Resumen</a>
+        <a href="#/asia" data-route="asia">Asia</a>
+        <a href="#/londres" data-route="londres">Londres</a>
+        <a href="#/nuevayork" data-route="nuevayork">Nueva York</a>
+        <a href="#/metodo" data-route="method">Método</a>
+      </nav>
+      <div class="clock" role="timer" aria-label="Hora actual en Perú">
+        <span class="clock-time" id="clock-time">--:--:--</span>
+        <span class="clock-zone">hora de Perú (UTC-5)</span>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false">Modo oscuro</button>
+      </div>
+    </div>
+    <div class="status-row">
+      <div class="status" id="clock-status" aria-label="Estado de las sesiones"></div>
+    </div>
+  </header>
+
+  <main class="container" id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    Horas en hora de Perú (UTC-5). Mapa de investigación de mercado: no es una señal de entrada ni una garantía de rentabilidad.
+  </footer>
+
+  <!-- Espacio de nombres y utilidades -->
+  <script src="js/utils/time.js"></script>
+  <script src="js/utils/dom.js"></script>
+
+  <!-- Datos -->
+  <script src="js/data/meta.js"></script>
+  <script src="js/data/asia.js"></script>
+  <script src="js/data/londres.js"></script>
+  <script src="js/data/nueva-york.js"></script>
+
+  <!-- Componentes -->
+  <script src="js/components/clock.js"></script>
+  <script src="js/components/dial.js"></script>
+  <script src="js/components/gantt.js"></script>
+  <script src="js/components/charts.js"></script>
+  <script src="js/components/asset.js"></script>
+
+  <!-- Vistas y arranque -->
+  <script src="js/views/overview.js"></script>
+  <script src="js/views/session.js"></script>
+  <script src="js/views/method.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
